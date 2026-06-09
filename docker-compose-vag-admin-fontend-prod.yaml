@@ -1,0 +1,16 @@
+version: "3.5"
+
+networks:
+  web-app-net:
+    name: web-app-net
+    driver: bridge
+
+services:
+  frontend:
+    container_name: frontend-bag-voting-admin
+    image: smfkarimbdcalling/bag-voting-front-admin:frontend-service-prod-1.0.2
+    ports:
+      - 3000:3000
+    networks:
+      - web-app-net
+##End of Scripts
